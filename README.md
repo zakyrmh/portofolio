@@ -26,8 +26,8 @@ Buka alamat yang dicetak oleh terminal. Kedua halaman menggunakan komponen porto
 ## Rilis Netlify
 
 1. Setelah draf dan tampilan disetujui, isi email yang boleh ditampilkan dan set `approvedForRelease` ke `true` dalam profil.
-2. Build Netlify otomatis menggunakan URL utama situs, baik subdomain Netlify maupun domain khusus. Atur `PORTFOLIO_SITE_URL` jika perlu memilih origin HTTPS produksi secara eksplisit. Konfigurasi build adalah `pnpm build` dan direktori publikasinya `dist`.
-3. Uji konfigurasi rilis lokal dengan `PORTFOLIO_RELEASE=1 PORTFOLIO_SITE_URL=https://domain-produksi-anda pnpm build`, mengganti URL dengan origin yang sebenarnya. Build Netlify menerapkan pemeriksaan rilis secara otomatis.
+2. Domain produksi default adalah `https://zakyr.my.id`. Jika variabel `PORTFOLIO_SITE_URL` di Netlify masih berisi alamat lama, hapus variabel itu untuk menggunakan default atau ubah nilainya ke domain produksi yang benar. Konfigurasi build adalah `pnpm build` dan direktori publikasinya `dist`.
+3. Uji konfigurasi rilis lokal dengan `PORTFOLIO_RELEASE=1 pnpm build`. Build Netlify menerapkan pemeriksaan rilis secara otomatis.
 4. Setelah deployment disetujui, periksa HTTPS, kedua locale, canonical, hreflang, sitemap, robots.txt, dan tautan publik. Jalankan audit Lighthouse kedua locale sesuai PRD.
 
 Build lokal tetap dapat dibuat selama konten masih draf. Halaman draf mengirimkan metadata `noindex` dan `robots.txt` membatasi crawling. Preview draf ditujukan untuk peninjauan lokal.
