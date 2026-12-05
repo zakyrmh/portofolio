@@ -1,0 +1,30 @@
+---
+import { Image } from 'astro:assets';
+import type { CollectionEntry } from 'astro:content';
+import { labels, type Locale } from '../data/profile';
+
+interface Props { project: CollectionEntry<'projects'>; locale: Locale; }
+
+const { project, locale } = Astro.props;
+const { title, subtitle, summary, contribution, result, technologies, image, repository, demo, link } = project.data;
+const copy = labels[locale];
+---
+
+<article class="project-card" id={`project-${project.id}`} aria-labelledby={`title-${project.id}`}>
+  {image && <Image class="project-image" src={image.src} alt={image.alt[locale]} widths={[480, 800]} sizes="(min-width: 768px) 50vw, 100vw" />}
+  <div>
+    <h3 id={`title-${project.id}`}>{title}</h3>
+    <p class="project-subtitle">{subtitle[locale]}</p>
+  </div>
+  <p>{summary[locale]}</p>
+  <p><strong>{copy.contribution}</strong><br />{contribution[locale]}</p>
+  {result && <p>{result[locale]}</p>}
+  <ul class="tags">
+    {technologies.map((technology) => <li>{technology}</li>)}
+  </ul>
+  {(repository || demo || link) && <div class="project-links">
+    {repository && <a class="text-link" href={repository} aria-label={`${copy.repository} · ${title}`}>{copy.repository}</a>}
+    {demo && <a class="text-link" href={demo} aria-label={`${copy.demo} · ${title}`}>{copy.demo}</a>}
+    {link && <a class="text-link" href={link} aria-label={`${copy.projectLink} · ${title}`}>{copy.projectLink}</a>}
+  </div>}
+</article>

@@ -1,0 +1,102 @@
+[
+  {
+    "id": "lumiere",
+    "order": 1,
+    "title": "Lumiere",
+    "subtitle": {"id": "Rekomendasi film dengan penjelasan", "en": "Explainable movie recommendations"},
+    "summary": {
+      "id": "Sistem rekomendasi film yang menjelaskan mengapa suatu judul disarankan. Model neural collaborative filtering menggunakan data MovieLens 1M.",
+      "en": "A movie recommender that explains why it suggests a title. Its neural collaborative filtering model uses MovieLens 1M data."
+    },
+    "contribution": {
+      "id": "Berkolaborasi dalam proyek akhir Pijak dan IBM SkillsBuild yang menghubungkan antarmuka SvelteKit dengan layanan inferensi FastAPI.",
+      "en": "Collaborated on the Pijak and IBM SkillsBuild capstone that connected a SvelteKit interface to a FastAPI inference service."
+    },
+    "result": {
+      "id": "Tim melaporkan RMSE uji 0,88 pada skala rating 1–5 dan menjalankan backend di Google Cloud Run.",
+      "en": "The team reported a test RMSE of 0.88 on a 1–5 rating scale and deployed the backend on Google Cloud Run."
+    },
+    "technologies": ["TensorFlow", "FastAPI", "SvelteKit", "Docker", "Cloud Run"],
+    "link": "https://www.linkedin.com/feed/update/urn:li:activity:7477723331786457089/"
+  },
+  {
+    "id": "spektra",
+    "order": 2,
+    "title": "SPEKTRA",
+    "subtitle": {"id": "Antrean digital layanan publik Sawahlunto", "en": "Digital queue for Sawahlunto public services"},
+    "summary": {
+      "id": "Platform antrean untuk Mal Pelayanan Publik Sawahlunto dengan reservasi daring, check-in QR, dan tampilan antrean real-time.",
+      "en": "A queue management platform for Sawahlunto Public Service Mall, with online bookings, QR check-in, and live queue displays."
+    },
+    "contribution": {
+      "id": "Memimpin tim empat orang dan mengoordinasikan alur reservasi, pendaftaran di lokasi, akses berbasis peran, dan pelaporan PDF/Excel.",
+      "en": "Managed a four-person team and coordinated booking, walk-in registration, role-based access, and PDF/Excel reporting."
+    },
+    "technologies": ["Laravel", "PHP", "MySQL", "Tailwind CSS", "WebSockets"],
+    "repository": "https://github.com/zakyrmh/pbl-spektra"
+  },
+  {
+    "id": "oa-motion",
+    "order": 3,
+    "title": "OA-Motion",
+    "subtitle": {"id": "Panduan latihan dengan pengolahan di perangkat", "en": "On-device exercise guidance"},
+    "summary": {
+      "id": "Prototipe panduan latihan adaptif untuk Samsung Solve for Tomorrow 2026. Pemrosesan video dilakukan di perangkat.",
+      "en": "An adaptive exercise-guidance prototype for Samsung Solve for Tomorrow 2026. Video is processed on the device."
+    },
+    "contribution": {
+      "id": "Memimpin pengembangan dan mengimplementasikan pelacakan pose, estimasi sudut lutut, serta panduan suara berbahasa Indonesia.",
+      "en": "Led development and implemented pose tracking, knee-angle estimation, and Indonesian voice coaching."
+    },
+    "technologies": ["React", "TypeScript", "MediaPipe", "WebAssembly", "Tailwind CSS"],
+    "repository": "https://github.com/zakyrmh/oa-motion"
+  },
+  {
+    "id": "robotik-pnp-platform",
+    "order": 4,
+    "title": "Robotik PNP",
+    "subtitle": {"id": "Platform manajemen organisasi", "en": "Club management platform"},
+    "summary": {
+      "id": "Platform internal untuk rekrutmen, absensi QR, kegiatan, dan tugas bengkel UKM Robotik PNP.",
+      "en": "An internal platform for recruitment, QR attendance, club activities, and workshop duties."
+    },
+    "contribution": {
+      "id": "Membangun platform dan mengimplementasikan kontrol akses untuk tujuh peran menggunakan Supabase dan PostgreSQL.",
+      "en": "Built the platform and implemented access control for seven roles using Supabase and PostgreSQL."
+    },
+    "technologies": ["Next.js", "React", "TypeScript", "Supabase", "PostgreSQL", "Tailwind CSS"],
+    "repository": "https://github.com/zakyrmh/robotik-pnp"
+  },
+  {
+    "id": "growth-monitoring",
+    "order": 5,
+    "title": "Hybrid AI Stunting Screening",
+    "subtitle": {"id": "Prototipe skrining dan pemantauan pertumbuhan", "en": "Screening and growth monitoring prototype"},
+    "summary": {
+      "id": "Proyek pengembangan sistem skrining dan pencatatan pertumbuhan anak yang menggabungkan model Random Forest dan aturan berbasis pengetahuan.",
+      "en": "A development project combining a Random Forest model with knowledge-based rules for screening and recording child growth."
+    },
+    "contribution": {
+      "id": "Mengintegrasikan Laravel dan Livewire dengan layanan inferensi FastAPI serta membangun alur pencatatan dan pemantauan pertumbuhan.",
+      "en": "Integrated Laravel and Livewire with a FastAPI inference service and built workflows for recording and tracking growth."
+    },
+    "technologies": ["Laravel", "Livewire", "FastAPI", "Python", "scikit-learn", "SQLite"],
+    "repository": "https://github.com/zakyrmh/stunting-prediction-system"
+  },
+  {
+    "id": "personal-finance",
+    "order": 6,
+    "title": "Personal Finance App",
+    "subtitle": {"id": "Manajemen dompet dan transaksi", "en": "Wallet and transaction management"},
+    "summary": {
+      "id": "Aplikasi untuk mengelola beberapa dompet, transaksi, transfer, pembagian tagihan, dan utang-piutang.",
+      "en": "An app for managing multiple wallets, transactions, transfers, split bills, and debts."
+    },
+    "contribution": {
+      "id": "Membangun API Go/Fiber dan antarmuka Nuxt/Vue, serta menggunakan trigger PostgreSQL untuk memperbarui saldo.",
+      "en": "Built the Go/Fiber API and Nuxt/Vue frontend, and used PostgreSQL triggers to update wallet balances."
+    },
+    "technologies": ["Go", "Fiber", "PostgreSQL", "Nuxt", "Vue.js", "TypeScript"],
+    "repository": "https://github.com/zakyrmh/finance-app-backend"
+  }
+]

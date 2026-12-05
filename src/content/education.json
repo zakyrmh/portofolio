@@ -1,0 +1,15 @@
+[
+  {
+    "id": "pnp",
+    "start": "2024-08",
+    "institution": {"id": "Politeknik Negeri Padang", "en": "Padang State Polytechnic"},
+    "program": {"id": "Sarjana Terapan Teknologi Rekayasa Perangkat Lunak", "en": "Bachelor of Applied Science in Software Engineering Technology"}
+  },
+  {
+    "id": "sman",
+    "start": "2020-07",
+    "end": "2023-05",
+    "institution": {"id": "SMAN 1 Ranah Pesisir", "en": "Ranah Pesisir State High School No. 1"},
+    "program": {"id": "Matematika dan Ilmu Pengetahuan Alam", "en": "High School Diploma in Mathematics and Natural Sciences"}
+  }
+]

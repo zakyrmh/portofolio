@@ -1,0 +1,26 @@
+[
+  {
+    "id": "languages",
+    "order": 1,
+    "title": {"id": "Bahasa Pemrograman", "en": "Programming Languages"},
+    "items": ["TypeScript", "JavaScript", "Python", "PHP", "Go", "Rust", "C++", "Java", "Kotlin", "SQL"]
+  },
+  {
+    "id": "web",
+    "order": 2,
+    "title": {"id": "Pengembangan Web", "en": "Web Development"},
+    "items": ["Laravel", "React", "Next.js", "Vue.js", "Nuxt", "Astro", "SvelteKit", "FastAPI", "Fiber", "Tailwind CSS"]
+  },
+  {
+    "id": "ai-robotics",
+    "order": 3,
+    "title": {"id": "AI & Robotika", "en": "AI & Robotics"},
+    "items": ["TensorFlow", "scikit-learn", "MediaPipe", "Ultralytics", "ROS 2", "Arduino IDE"]
+  },
+  {
+    "id": "platforms",
+    "order": 4,
+    "title": {"id": "Data & Infrastruktur", "en": "Data & Infrastructure"},
+    "items": ["PostgreSQL", "MySQL", "MongoDB", "SQLite", "Supabase", "Git", "Docker", "Google Cloud", "AWS"]
+  }
+]

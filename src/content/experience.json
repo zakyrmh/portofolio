@@ -1,0 +1,68 @@
+[
+  {
+    "id": "komdigi",
+    "organization": "Komdigi · Artificial Intelligence Talent Factory",
+    "start": "2026-08",
+    "role": {"id": "AI Engineer Fellow", "en": "AI Engineer Fellow"},
+    "description": {
+      "id": "Mengikuti program magang dengan fokus pada machine learning, pemrosesan bahasa alami, serta riset dan pengembangan AI. Menyelesaikan pelatihan Deep Learning melalui Digital Talent Academy.",
+      "en": "Participate in an internship focused on machine learning, natural language processing, and AI research and development. Completed Deep Learning training through Digital Talent Academy."
+    }
+  },
+  {
+    "id": "robotik-pnp-asv",
+    "organization": "UKM Robotik · Politeknik Negeri Padang",
+    "start": "2026-05",
+    "role": {
+      "id": "Anggota Pendiri Tim – Autonomous Surface Vehicle (ASV)",
+      "en": "Founding Team Member – Autonomous Surface Vehicle (ASV)"
+    },
+    "description": {
+      "id": "Menangani rekayasa kelistrikan dan perangkat lunak ASV. Menyusun rencana anggaran biaya (RAB), menentukan kebutuhan komponen, menghitung konsumsi daya, membuat diagram kelistrikan, serta merancang sistem kelistrikan dan mengintegrasikannya dengan perangkat lunak. Mengintegrasikan Pixhawk dengan Jetson Orin Nano yang menjalankan ROS 2 dan YOLO untuk visi komputer.",
+      "en": "Work on electrical and software engineering for the ASV. Prepare cost estimates, define component requirements, calculate power consumption, create electrical diagrams, and design the electrical system and integrate it with the software. Integrate Pixhawk with a Jetson Orin Nano running ROS 2 and YOLO for computer vision."
+    }
+  },
+  {
+    "id": "pijak",
+    "organization": "Pijak × IBM SkillsBuild",
+    "start": "2026-02",
+    "end": "2026-07",
+    "role": {"id": "Peserta Program AI Engineering", "en": "AI Engineering Cohort Participant"},
+    "description": {
+      "id": "Menyelesaikan program intensif Python, machine learning, deep learning, dan pengembangan sistem AI. Berkolaborasi dalam proyek akhir Lumiere.",
+      "en": "Completed an intensive program in Python, machine learning, deep learning, and AI system development. Collaborated on the Lumiere capstone."
+    }
+  },
+  {
+    "id": "adabiah",
+    "organization": "SMP Adabiah Padang",
+    "start": "2025-07",
+    "end": "2026-01",
+    "role": {"id": "Instruktur Ekstrakurikuler Robotika", "en": "Robotics Extracurricular Instructor"},
+    "description": {
+      "id": "Menyusun kurikulum perakitan, pemrograman, dan pengujian robot untuk siswa SMP. Mendampingi tim sekolah dalam persiapan kompetisi lokal.",
+      "en": "Designed a robot assembly, programming, and testing curriculum for middle school students. Mentored the school team as it prepared for local competitions."
+    }
+  },
+  {
+    "id": "robotik-pnp",
+    "organization": "UKM Robotik · Politeknik Negeri Padang",
+    "start": "2025-06",
+    "role": {"id": "Wakil Divisi KRSBI-B & Anggota Tim Publikasi", "en": "KRSBI-B Division Deputy & Publication Team Member"},
+    "description": {
+      "id": "Mengoordinasikan pengembangan robot sepak bola beroda, dari perakitan dan pemrograman hingga persiapan kompetisi nasional. Mendokumentasikan proyek dan kegiatan organisasi.",
+      "en": "Coordinate wheeled soccer robot development, from assembly and programming through preparation for national competitions. Document projects and club activities."
+    }
+  },
+  {
+    "id": "student-organizations",
+    "organization": "SMAN 1 Ranah Pesisir",
+    "start": "2020-11",
+    "end": "2022-10",
+    "role": {"id": "Koordinator Komunikasi OSIS & Anggota MPK", "en": "Student Council Communications Coordinator & MPK Member"},
+    "description": {
+      "id": "Mengoordinasikan publikasi kegiatan siswa sebagai pengurus OSIS. Sebelumnya, mewakili aspirasi siswa dan membantu pengawasan organisasi melalui MPK.",
+      "en": "Coordinated communication and publicity for student activities. Previously represented student interests and helped oversee student organizations through MPK."
+    }
+  }
+]

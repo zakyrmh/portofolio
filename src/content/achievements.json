@@ -1,0 +1,10 @@
+[
+  {"id":"deep-learning","order":1,"type":"certificate","title":{"id":"Deep Learning","en":"Deep Learning"},"issuer":"Digital Talent Academy · AITF","date":"2026-08"},
+  {"id":"cloud-spanner","order":2,"type":"achievement","title":{"id":"Create and Manage Cloud Spanner Instances","en":"Create and Manage Cloud Spanner Instances"},"issuer":"Google Cloud Skills Boost","date":"2026-08"},
+  {"id":"ai-literacy","order":3,"type":"certificate","title":{"id":"Literasi Kecerdasan Artifisial","en":"Artificial Intelligence Literacy"},"issuer":"Institut Teknologi Bandung","date":"2026-08"},
+  {"id":"junior-web","order":4,"type":"certificate","title":{"id":"Junior Web Developer (VSGA)","en":"Junior Web Developer (VSGA)"},"issuer":"Digital Talent Scholarship","date":"2025-08"},
+  {"id":"ml-basics","order":5,"type":"certificate","title":{"id":"Belajar Machine Learning untuk Pemula","en":"Learning Machine Learning for Beginners"},"issuer":"Dicoding Indonesia"},
+  {"id":"data-analysis","order":6,"type":"certificate","title":{"id":"Belajar Analisis Data dengan Python","en":"Learning Data Analysis with Python"},"issuer":"Dicoding Indonesia","date":"2024-12"},
+  {"id":"ibm-granite","order":7,"type":"certificate","title":{"id":"Code Generation and Optimization Using IBM Granite","en":"Code Generation and Optimization Using IBM Granite"},"issuer":"IBM"},
+  {"id":"it-essentials","order":8,"type":"certificate","title":{"id":"IT Essentials","en":"IT Essentials"},"issuer":"Cisco Networking Academy"}
+]
