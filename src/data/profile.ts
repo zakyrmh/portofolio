@@ -12,8 +12,7 @@ export const profile = {
   name: 'Zaky Ramadhan',
   portrait: undefined as Portrait | undefined,
   approvedForRelease: true,
-  // Set only after the owner confirms the public address.
-  email: '',
+  email: 'zaxxyyramadhan@gmail.com',
   socials: [
     { label: 'GitHub', url: 'https://github.com/zakyrmh' },
     { label: 'LinkedIn', url: 'https://www.linkedin.com/in/zakyramadhan06/' },
